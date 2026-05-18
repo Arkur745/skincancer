@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs and outputs
+logs/
+outputs/
+*.log
+
+# PyTorch / model weights
+*.pth
+*.pt
+
+# Dataset files and temporary splits
+data/*
+!data/.gitkeep
+
+# IDE/editor files
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Python packaging
+*.egg-info/
+*.eggs/
+dist/
+build/
+*.manifest
+*.spec
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Ignore local environment files
+.env
+*.env
+
+# Ignore test artifacts
+pytest_cache/
+coverage/
+htmlcov/
+
+# Ignore system files
+*.tmp
+*.temp
